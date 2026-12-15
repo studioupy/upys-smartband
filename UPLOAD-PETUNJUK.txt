@@ -1,0 +1,14 @@
+PETUNJUK UPLOAD UPY'S SMARTBAND
+
+1. Hapus file/folder proyek lama di repository GitHub (sisakan README.md jika mau, tetapi lebih rapi jika repository dikosongkan).
+2. Ekstrak ZIP ini di komputer.
+3. Buka folder hasil ekstrak. Yang terlihat langsung adalah folder .github, folder app, serta file build.gradle.kts, settings.gradle.kts, gradle.properties, README.md, dan .gitignore.
+4. Di GitHub, buka repository studioupy/upys-smartband.
+5. Pilih Add file > Upload files.
+6. Unggah ISI folder hasil ekstrak, bukan folder pembungkusnya. Pastikan .github/workflows/android.yml ikut terunggah.
+7. Commit changes ke branch main.
+8. Buka tab Actions dan pilih workflow Build Android APK. Jika belum berjalan otomatis, klik Run workflow.
+9. Setelah selesai sukses, buka hasil workflow dan unduh artifact bernama upys-smartband-debug-apk.
+
+CATATAN:
+Ini adalah source project Android versi awal untuk diuji. Fitur saat ini mencakup antarmuka aplikasi dan deteksi notifikasi Google Maps secara lokal. Ini BELUM menjamin instruksi navigasi tampil di REDMI Watch 6 Active; hal itu perlu diuji bersama Mi Fitness dan firmware jam. APK yang dibuat adalah debug APK untuk pengujian.
